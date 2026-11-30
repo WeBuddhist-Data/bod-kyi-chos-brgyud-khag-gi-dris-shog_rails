@@ -11,10 +11,14 @@
             "id": "1f3c35936be80bd7",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "དྲི་ཤོག/རྙིང་མ།/མཁས་འཇུག་གི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "མཁས་འཇུག་གི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག"
             }
           }
         ]
@@ -194,7 +198,7 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "15014ceefa497d3c",
+  "active": "1f3c35936be80bd7",
   "lastOpenFiles": [
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg",
     "དྲི་ཤོག/རྙིང་མ།/ལོ་རིམ་དྲུག་པ། སེམས་ཉིད་ངལ་གསོ།.md",
