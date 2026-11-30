@@ -11,12 +11,14 @@
             "id": "78e658911a39d29a",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "0-INBOX/raw-data/དགེ་ལུགས།/5_6321189912561325431.pdf"
+                "file": "1-SOURCES/Commentaries/2019 རྣམ་བཤད་སྙིང་པོ་རྒྱན་གྱི་དྲི་བ།.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "5_6321189912561325431"
+              "icon": "lucide-file",
+              "title": "2019 རྣམ་བཤད་སྙིང་པོ་རྒྱན་གྱི་དྲི་བ།"
             }
           }
         ]
@@ -198,8 +200,8 @@
   },
   "active": "78e658911a39d29a",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/2019 རྣམ་བཤད་སྙིང་པོ་རྒྱན་གྱི་དྲི་བ།.md",
     "0-INBOX/raw-data/དགེ་ལུགས།/5_6321189912561325431.pdf",
+    "1-SOURCES/Commentaries/2019 རྣམ་བཤད་སྙིང་པོ་རྒྱན་གྱི་དྲི་བ།.md",
     "0-INBOX/raw-data/དགེ་ལུགས།/5_6271716338897524248.pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/5_6131991066959676740.pdf",
     "དྲི་ཤོག/དགེ་ལུགས།/2019 རྣམ་བཤད་སྙིང་པོ་རྒྱན་གྱི་དྲི་བ།.md",
