@@ -11,12 +11,12 @@
             "id": "78e658911a39d29a",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "pdf",
               "state": {
-                "file": "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg"
+                "file": "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ ཡིག་རྒྱུགས་དྲི་ཤོག 2nd exam.pdf"
               },
-              "icon": "lucide-image",
-              "title": "dritshog-07"
+              "icon": "lucide-file-text",
+              "title": "༢༠༢༦ ཡིག་རྒྱུགས་དྲི་ཤོག 2nd exam"
             }
           }
         ]
@@ -198,10 +198,11 @@
   },
   "active": "78e658911a39d29a",
   "lastOpenFiles": [
+    "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ ཡིག་རྒྱུགས་དྲི་ཤོག.pdf",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-06.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-05.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/སྤྱོད་འཇུག་ལེའུ་དང་པོའི་དྲི་བ།.md",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-02.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-01.jpg",
@@ -223,7 +224,6 @@
     "1-SOURCES/Commentaries/སེར་སྨད་སློབ་དཔོན་དང་པོའི་ཕར་ཕྱིན་དང་པོའི་དྲི་བ་དྲི་ལན་ཕྱོགས་བསྒྲིགས།.md",
     "1-SOURCES/Commentaries/མཛོད་ཀྱི་དྲི་ལན་རྟོགས་ལྡན་གྱི་གོལ་ས.md",
     "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ ཡིག་རྒྱུགས་དྲི་ཤོག 2nd exam.pdf",
-    "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ ཡིག་རྒྱུགས་དྲི་ཤོག.pdf",
     "དྲི་ཤོག/བཀའ་བརྒྱུད།/ལེགས་བཤད་གླིང་ལོ་འཁོར་ཡིག་རྒྱུགས་༢༠༢༦ ལོ་རིམ་གཉིས་པ་དང་པོ་ཨིང་ཇི.md",
     "དྲི་ཤོག/དགེ་ལུགས།/སློབ་དཔོན་དང་པོའི་མཛོད་ཀྱི་དྲི་བ་དྲི་ལན་ཕྱོགས་བསྒྲིགས།.md",
     "དྲི་ཤོག/དགེ་ལུགས།/སློབ་དཔོན་དང་པོའི་དབུ་མའི་དྲི་བ་དང་དྲི་ལན་ཕྱོགས་བསྒྲིགས།.md",
