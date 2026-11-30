@@ -11,14 +11,12 @@
             "id": "78e658911a39d29a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "0-INBOX/raw-data/རྙིང་མ།/སྤྱོད་འཇུག་ལེའུ་དང་པོའི་དྲི་བ།.md",
-                "mode": "source",
-                "source": false
+                "file": "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg"
               },
-              "icon": "lucide-file",
-              "title": "སྤྱོད་འཇུག་ལེའུ་དང་པོའི་དྲི་བ།"
+              "icon": "lucide-image",
+              "title": "dritshog-07"
             }
           }
         ]
@@ -198,19 +196,19 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "78e658911a39d29a",
   "lastOpenFiles": [
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-06.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-05.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/སྤྱོད་འཇུག་ལེའུ་དང་པོའི་དྲི་བ།.md",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-02.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-01.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-11.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-10.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-09.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-08.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-04.jpg",
     "1-SOURCES/Commentaries/སེར་སྨད་སློབ་དཔོན་དང་པོའི་འཛིན་གྲྭའི་འདུལ་བའི་དྲི་བ་དྲི་ལན་ཕྱོགས་བསྒྲིགས།.md",
     "དྲི་ཤོག/རྙིང་མ།/སྤྱོད་འཇུག་ལེའུ་དང་པོའི་དྲི་བ།.md",
     "དྲི་ཤོག/རྙིང་མ།/མཁས་འཇུག་གི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག.md",
@@ -218,7 +216,6 @@
     "དྲི་ཤོག/རྙིང་མ།/སྡོམ་གསུམ་རྣམ་ངེས་ཀྱི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག.md",
     "0-INBOX/raw-data/རྙིང་མ།/4e75c3f9-475c-41a0-84ad-6f06d7756b0a.jfif",
     "0-INBOX/raw-data/རྙིང་མ།/6dd3d369-0212-42d8-8003-a048d2e14bda.jfif",
-    "0-INBOX/raw-data/རྙིང་མ།/སྤྱོད་འཇུག་ལེའུ་དང་པོའི་དྲི་བ།.md",
     "0-INBOX/raw-data/རྙིང་མ།",
     "0-INBOX/raw-data/New folder",
     "དྲི་ཤོག/དགེ་ལུགས།/སེར་སྨད་སློབ་དཔོན་དང་པོའི་འཛིན་གྲྭའི་འདུལ་བའི་དྲི་བ་དྲི་ལན་ཕྱོགས་བསྒྲིགས། (1).md",
