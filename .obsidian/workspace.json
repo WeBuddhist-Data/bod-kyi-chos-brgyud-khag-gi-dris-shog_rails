@@ -11,14 +11,12 @@
             "id": "a560e3981b234542",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "0-INBOX/raw-data/རྙིང་མ།/རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན།.md",
-                "mode": "source",
-                "source": false
+                "file": "0-INBOX/raw-data/རྙིང་མ།/dritshog-03.jpg"
               },
-              "icon": "lucide-file",
-              "title": "རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན།"
+              "icon": "lucide-image",
+              "title": "dritshog-03"
             }
           }
         ]
@@ -198,17 +196,19 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "15014ceefa497d3c",
+  "active": "a560e3981b234542",
   "lastOpenFiles": [
+    "0-INBOX/raw-data/རྙིང་མ།/རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན།.md",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-12.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-11.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-10.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-09.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-08.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-06.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-05.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-04.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-03.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-02.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-01.jpg",
     "0-INBOX/raw-data/དགེ་ལུགས།/མཛོད་ཀྱི་སྐོར་རྟགས་གསལ།_.pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/རྣམའགྲེལལའུདངཔོའིདྲིསལན (1).pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/ལྔ་ཕྲུགས་ཉེར་གཅིག་གི་རེའུ་མིག_Dorjee_Gyaltsen_.pdf",
@@ -242,9 +242,6 @@
     "དྲི་ཤོག/རྙིང་མ།/མཁས་འཇུག་གི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག.md",
     "དྲི་ཤོག/རྙིང་མ།/རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན།.md",
     "དྲི་ཤོག/རྙིང་མ།/དབུ་མ རྩ་བ་ཤེས་རབ ཡིག་རྒྱུགས་དྲི་ཤོག ༡ (༢༠༡༨).md",
-    "དྲི་ཤོག/རྙིང་མ།/ལོ་འཁོར་རྒྱུགས་སྤྲོད་ཆེན་མོ་ཐེངས ༤༡ པའི་དྲི་ཤོག (རྩ་ཤེས).md",
-    "དྲི་ཤོག/བཀའ་བརྒྱུད།/སྔགས་ཀྱི་སྤྱི་དོན།.md",
-    "Pasted image 20261202075552.png",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg"
+    "དྲི་ཤོག/རྙིང་མ།/ལོ་འཁོར་རྒྱུགས་སྤྲོད་ཆེན་མོ་ཐེངས ༤༡ པའི་དྲི་ཤོག (རྩ་ཤེས).md"
   ]
 }
