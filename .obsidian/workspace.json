@@ -11,12 +11,12 @@
             "id": "a560e3981b234542",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "pdf",
               "state": {
-                "file": "0-INBOX/raw-data/རྙིང་མ།/dritshog-03.jpg"
+                "file": "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ལོའི་ཡིག་རྒྱུགས་དྲི་ཤོག།དང་པོ།.pdf"
               },
-              "icon": "lucide-image",
-              "title": "dritshog-03"
+              "icon": "lucide-file-text",
+              "title": "༢༠༢༦ལོའི་ཡིག་རྒྱུགས་དྲི་ཤོག།དང་པོ།"
             }
           }
         ]
@@ -198,17 +198,18 @@
   },
   "active": "a560e3981b234542",
   "lastOpenFiles": [
-    "0-INBOX/raw-data/རྙིང་མ།/རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན།.md",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-12.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-11.jpg",
+    "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ལོའི་ཡིག་རྒྱུགས་དྲི་ཤོག གཉིས་པ།.pdf",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-10.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-11.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-12.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-01.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-03.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན།.md",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-09.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-08.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-06.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-05.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-04.jpg",
     "0-INBOX/raw-data/དགེ་ལུགས།/མཛོད་ཀྱི་སྐོར་རྟགས་གསལ།_.pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/རྣམའགྲེལལའུདངཔོའིདྲིསལན (1).pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/ལྔ་ཕྲུགས་ཉེར་གཅིག་གི་རེའུ་མིག_Dorjee_Gyaltsen_.pdf",
