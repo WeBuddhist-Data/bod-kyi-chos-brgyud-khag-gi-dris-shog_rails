@@ -11,12 +11,12 @@
             "id": "a560e3981b234542",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "image",
               "state": {
-                "file": "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ལོའི་ཡིག་རྒྱུགས་དྲི་ཤོག།དང་པོ།.pdf"
+                "file": "0-INBOX/raw-data/རྙིང་མ།/dritshog-01.jpg"
               },
-              "icon": "lucide-file-text",
-              "title": "༢༠༢༦ལོའི་ཡིག་རྒྱུགས་དྲི་ཤོག།དང་པོ།"
+              "icon": "lucide-image",
+              "title": "dritshog-01"
             }
           }
         ]
@@ -198,18 +198,20 @@
   },
   "active": "a560e3981b234542",
   "lastOpenFiles": [
-    "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ལོའི་ཡིག་རྒྱུགས་དྲི་ཤོག གཉིས་པ།.pdf",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-02.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-03.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-04.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-05.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-06.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-08.jpg",
+    "0-INBOX/raw-data/རྙིང་མ།/dritshog-09.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-10.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-11.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/dritshog-12.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-13.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-01.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-03.jpg",
     "0-INBOX/raw-data/རྙིང་མ།/རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན།.md",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-09.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-08.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-07.jpg",
-    "0-INBOX/raw-data/རྙིང་མ།/dritshog-06.jpg",
+    "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ལོའི་ཡིག་རྒྱུགས་དྲི་ཤོག།དང་པོ།.pdf",
+    "0-INBOX/raw-data/བཀའ་བརྒྱུད།/༢༠༢༦ལོའི་ཡིག་རྒྱུགས་དྲི་ཤོག གཉིས་པ།.pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/མཛོད་ཀྱི་སྐོར་རྟགས་གསལ།_.pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/རྣམའགྲེལལའུདངཔོའིདྲིསལན (1).pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/ལྔ་ཕྲུགས་ཉེར་གཅིག་གི་རེའུ་མིག_Dorjee_Gyaltsen_.pdf",
@@ -218,8 +220,6 @@
     "0-INBOX/raw-data/དགེ་ལུགས།/བཀའ་གཉིས་དབུ་མའི་དྲི་ལན་ཕྱོགས་བསྒྲིགས།_༢༠༢༢ (1).pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/ཕར་ཕྱིན་གཉིས་པའི་དྲི་བ་དྲི་ལན།_༢༠༢༢ (5).pdf",
     "0-INBOX/raw-data/དགེ་ལུགས།/དྲང་ངེས་དྲི་ལན།་2019 2.pdf",
-    "0-INBOX/raw-data/དགེ་ལུགས།/དགེ་ལུགས་པའི་གྲབ་མཐའ་བྱུང་ཚུལ་སྐབས་ཀྱི་དྲི་བ་དང་ལན་ཕྱོགས་སྒྲིགས།.pdf",
-    "0-INBOX/raw-data/དགེ་ལུགས།/ཉེས་བྱས་སོ་གསུམ་གྱི་རེའུ་མིག_Dorjee_Gyaltsen_.pdf",
     "དྲི་ཤོག/དགེ་ལུགས།/མངོན་པ་མཛོད་ཀྱི་དྲི་ལན་རང་བློ་དང་མཐུན་པ་རྟོགས་ལྡན་གྱི་གོལ་ས་བཞུགས་སོ།.md",
     "དྲི་ཤོག/དགེ་ལུགས།/མཛོད་གནས་གསུམ་པ་འཇིག་རྟེན་བསྟན་པའི་གནས།.md",
     "དྲི་ཤོག/དགེ་ལུགས།/དྲང་ངེས་དྲི་ལན་སྤྱི་ལོ༢༠༡༩.md",
